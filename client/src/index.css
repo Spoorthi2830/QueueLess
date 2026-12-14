@@ -1,0 +1,35 @@
+:root {
+  font-family: Inter, 'Avenir Next', Avenir, 'Segoe UI', system-ui, sans-serif;
+  color: #201b3a;
+  background: #fbfaff;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+}
+
+html {
+  min-width: 320px;
+  min-height: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+body, button, input {
+  font-family: Inter, 'Avenir Next', Avenir, 'Segoe UI', system-ui, sans-serif;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+::selection {
+  color: #28204a;
+  background: #ddd5ff;
+}
